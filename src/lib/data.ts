@@ -14,12 +14,12 @@ export const profile = {
     "Applying strong analytical skills to identify issues and implement efficient software solutions — with a growing focus on ERP systems built on Odoo.",
   summary:
     "I'm a software developer based in Addis Ababa, Ethiopia, specializing in ERP customization and Odoo development, with strong Python, SQL, and full-stack skills. I've delivered compliance-critical integrations — including government e-invoicing (EIMS) automation within Odoo — and I care about translating complex regulatory and operational requirements into reliable, audit-ready systems across the full customization stack.",
-  currentlyLine: "Currently working as a Mid-Level ERP Developer at Pitron Tech Solutions.",
+  currentlyLine: "Currently working as a T24 Techno-Functional Consultant at Pitron Tech Solutions.",
   availability: "Open to ERP & full-stack work",
 };
 
 export const heroFields = [
-  { label: "Role", value: "Mid-Level ERP Developer" },
+  { label: "Role", value: "T24 & ERP Consultant" },
   { label: "Focus", value: "Odoo · Full-Stack" },
   { label: "Core stack", value: "Python · Next.js · PostgreSQL" },
   { label: "Based in", value: "Addis Ababa, ET" },
@@ -109,15 +109,29 @@ export type ExperienceEntry = {
 
 export const experience: ExperienceEntry[] = [
   {
-    role: "Mid-Level ERP Developer",
+    role: "T24 Techno-Functional Consultant",
     company: "Pitron Tech Solutions",
-    subtitle: "Odoo 18 Community · Multi-Client ERP Delivery",
-    start: "Feb 2026",
+    subtitle: "Core Banking · Temenos Transact (T24) R25 · Training and lab systems",
+    start: "May 2026",
     end: "Present",
     active: true,
     location: "Addis Ababa, Ethiopia",
     bullets: [
-      "Design and ship custom Odoo 18 Community modules across multiple client deployments — models, views, security, OWL front-end, QWeb reports, and CI/CD — including leading a multi-branch inventory management system replacing legacy software for a food & retail client.",
+      "Configured a salary loan in Arrangement Architecture (AA) from 22 business requirements, covering tiered interest, fees, schedule, settlement retries, payment rules and overdue stages. Published it on the training server and checked schedules, fees and repayment limits with test loans.",
+      "Set up 15 categories and 11 accounts, posted 18 transactions and built a 26-line general ledger report in T24 that balanced to zero.",
+      "Built an all-in-one branch page for customer search and account opening, using composite and tabbed screens, custom toolbars, input versions and enquiries.",
+      "Set up a personal T24 R25 lab (TAFJ, application server, PostgreSQL, Docker). Wrote a runbook for bulk record updates through OFS and tested it end to end there, including validation and back-out.",
+    ],
+  },
+  {
+    role: "ERP Technical Consultant",
+    company: "Pitron Tech Solutions",
+    subtitle: "Odoo 18 Community · Multi-Client ERP Delivery",
+    start: "Feb 2026",
+    end: "Aug 2026",
+    location: "Addis Ababa, Ethiopia",
+    bullets: [
+      "Designed and shipped custom Odoo 18 Community modules across multiple client deployments — models, views, security, OWL front-end, QWeb reports, and CI/CD — including leading a multi-branch inventory management system replacing legacy software for a food & retail client.",
       "Built an OWL-based executive dashboard (pitron_erp_dashboard) with a scheduled cron-sync architecture that ingests external Performance Tracking and Cash Collection APIs into normalized snapshot models, delivering fast daily-aggregated reporting without live API calls in the UI.",
       "Developed a Chapa payout webhook receiver with audit logging, idempotency via transaction reference, and automated draft vendor-bill creation, plus a ZKTeco biometric attendance integration.",
       "Implemented Ethiopian pension-law HR/payroll enhancements and an ERCA e-invoicing branch-registration module, and kept production instances healthy through production-safe SQL diagnostics — resolving module version conflicts and missing database constraints.",
